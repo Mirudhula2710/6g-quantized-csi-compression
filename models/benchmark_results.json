@@ -1,0 +1,54 @@
+{
+  "cr4": [
+    {
+      "variant": "FP32 (Baseline)",
+      "nmse_db": -24.39,
+      "size_kb": 4123.7,
+      "latency_ms": 0.474
+    },
+    {
+      "variant": "FP16",
+      "nmse_db": -24.39,
+      "size_kb": 2064.7,
+      "latency_ms": 1.013
+    },
+    {
+      "variant": "INT8",
+      "nmse_db": -23.77,
+      "size_kb": 1052.4,
+      "latency_ms": 0.413
+    },
+    {
+      "variant": "50% Pruned + INT8",
+      "nmse_db": -22.23,
+      "size_kb": 1052.4,
+      "latency_ms": 0.352
+    }
+  ],
+  "cr16": [
+    {
+      "variant": "FP32 (Baseline)",
+      "nmse_db": -23.43,
+      "size_kb": 1050.2,
+      "latency_ms": 0.284
+    },
+    {
+      "variant": "FP16",
+      "nmse_db": -23.43,
+      "size_kb": 527.9,
+      "latency_ms": 0.813
+    },
+    {
+      "variant": "INT8",
+      "nmse_db": -22.91,
+      "size_kb": 282.9,
+      "latency_ms": 0.352
+    },
+    {
+      "variant": "50% Pruned + INT8",
+      "nmse_db": -20.68,
+      "size_kb": 282.9,
+      "latency_ms": 0.347
+    }
+  ]
+}
